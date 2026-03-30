@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 5500)",
+      "WebFetch(domain:the-goonies.webflow.io)",
+      "Bash(curl -s \"https://the-goonies.webflow.io/\")",
+      "Bash(python3:*)",
+      "Bash(curl -s https://the-goonies.webflow.io/)",
+      "Read(//home/**)",
+      "Bash(perl -ne 'if \\(/<style>/\\) { $in=1 } if \\($in\\) { print } if \\(/<\\\\/style>/\\) { exit }')",
+      "Bash(start index.html)",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(cd:*)"
+    ]
+  }
+}
